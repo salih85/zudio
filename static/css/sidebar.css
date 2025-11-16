@@ -1,0 +1,22 @@
+
+        .sidebar {
+            background-color: #fff;
+            z-index: 5;
+        }
+
+        .sidebar-lists {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            gap: 20px;
+            font-size: 30px;
+            position: fixed;
+            top: 55%;
+            z-index: 5;
+        }
+
+        .anchor {
+            color: #fff;
+            text-decoration: none;
+        }
+  
